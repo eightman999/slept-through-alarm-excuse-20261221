@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = "Sorry I slept through you: you screamed 40 times, I heard a lullaby, and my pillow signed a non-disclosure agreement."
+TEXT = "I didn't ignore you — I heard all 40 alarms, assumed they were my dream's applause, and rolled over for an encore."
 
 
 def main():
